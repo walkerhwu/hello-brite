@@ -1,4 +1,4 @@
-# hello-brite: QA challenge
+# Cypress QA challenge
 
 A test-automation and manual-testing challenge covering a public website, a public REST API and a form-validation spec.
 
